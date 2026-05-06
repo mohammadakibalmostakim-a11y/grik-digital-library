@@ -1,0 +1,38 @@
+[
+  {
+    "title": "Pride and Prejudice",
+    "author": "Jane Austen",
+    "price": 12.99,
+    "link": "assets/demo.pdf"
+  },
+  {
+    "title": "1984",
+    "author": "George Orwell",
+    "price": 10.99,
+    "link": "assets/demo.pdf"
+  },
+  {
+    "title": "To Kill a Mockingbird",
+    "author": "Harper Lee",
+    "price": 9.99,
+    "link": "assets/demo.pdf"
+  },
+  {
+    "title": "The Great Gatsby",
+    "author": "F. Scott Fitzgerald",
+    "price": 11.99,
+    "link": "assets/demo.pdf"
+  },
+  {
+    "title": "Moby Dick",
+    "author": "Herman Melville",
+    "price": 13.99,
+    "link": "assets/demo.pdf"
+  },
+  {
+    "title": "Jane Eyre",
+    "author": "Charlotte Brontë",
+    "price": 12.49,
+    "link": "assets/demo.pdf"
+  }
+]

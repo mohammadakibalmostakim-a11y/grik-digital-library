@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Your Cart - GRiK</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="logo">GRiK.</div>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="free-books.html">Free Books</a></li>
+            <li><a href="paid-books.html">Paid Books</a></li>
+            <li><a href="cart.html" class="active">Cart <span id="cart-count">0</span></a></li>
+        </ul>
+    </nav>
+
+    <main class="home-container">
+        <h1 class="main-title">Your Cart</h1>
+        
+        <div style="background-color: var(--bg-card); padding: 2rem; border-radius: 12px; width: 100%; max-width: 800px; text-align: left;">
+            <div id="cart-items-container" style="margin-bottom: 2rem;"></div>
+            
+            <div style="border-top: 2px solid var(--bg-dark); padding-top: 1.5rem; display: flex; justify-content: space-between; align-items: center;">
+                <h2 id="cart-subtotal" style="color: var(--accent-color);">Subtotal: $0.00</h2>
+                <button id="checkout-btn" class="btn btn-primary">Proceed to Payment</button>
+            </div>
+        </div>
+    </main>
+
+    <script src="js/main.js"></script>
+    <script src="js/cart.js"></script>
+</body>
+</html>

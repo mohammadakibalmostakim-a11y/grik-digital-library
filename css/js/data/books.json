@@ -1,0 +1,32 @@
+[
+  {
+    "title": "Pride and Prejudice",
+    "author": "Jane Austen",
+    "link": "assets/demo.pdf"
+  },
+  {
+    "title": "1984",
+    "author": "George Orwell",
+    "link": "assets/demo.pdf"
+  },
+  {
+    "title": "To Kill a Mockingbird",
+    "author": "Harper Lee",
+    "link": "assets/demo.pdf"
+  },
+  {
+    "title": "The Great Gatsby",
+    "author": "F. Scott Fitzgerald",
+    "link": "assets/demo.pdf"
+  },
+  {
+    "title": "The Count of Monte Cristo",
+    "author": "Alexandre Dumas",
+    "link": "assets/demo.pdf"
+  },
+  {
+    "title": "Don Quixote",
+    "author": "Miguel de Cervantes Saavedra",
+    "link": "assets/demo.pdf"
+  }
+]

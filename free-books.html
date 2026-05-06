@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Free Books - GRiK</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="logo">GRiK.</div>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="free-books.html" class="active">Free Books</a></li>
+            <li><a href="paid-books.html">Paid Books</a></li>
+            <li><a href="cart.html">Cart <span id="cart-count">0</span></a></li>
+        </ul>
+    </nav>
+
+    <main class="home-container">
+        <h1 class="main-title">Free Library</h1>
+        
+        <div style="margin-bottom: 3rem; width: 100%; max-width: 500px;">
+            <input type="text" id="search-bar" placeholder="Search by title or author..." 
+                   style="width: 100%; padding: 1rem; border-radius: 8px; border: 2px solid var(--accent-color); background-color: var(--bg-dark); color: var(--text-main); font-size: 1.1rem; outline: none;">
+        </div>
+
+        <section id="book-container" class="action-section">
+            </section>
+    </main>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
