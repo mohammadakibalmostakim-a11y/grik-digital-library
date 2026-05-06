@@ -25,6 +25,8 @@ if (quoteDisplay) {
 const bookContainer = document.getElementById("book-container");
 const searchInput = document.getElementById("search-bar");
 
+const searchBtn = document.getElementById("search-btn");
+
 if (bookContainer) {
     // Fetch data from our JSON file
     fetch('data/books.json')
@@ -32,6 +34,26 @@ if (bookContainer) {
         .then(data => {
             displayBooks(data); // Display all books initially
 
+            // Function to run the search
+            function performSearch() {
+                const searchTerm = searchInput.value.toLowerCase();
+                const filteredBooks = data.filter(book => 
+                    book.title.toLowerCase().includes(searchTerm) || 
+                    book.author.toLowerCase().includes(searchTerm)
+                );
+                displayBooks(filteredBooks);
+            }
+
+            // Listen for Button Click OR Enter Key
+            if (searchBtn && searchInput) {
+                searchBtn.addEventListener('click', performSearch);
+                searchInput.addEventListener('keypress', (e) => {
+                    if (e.key === 'Enter') performSearch();
+                });
+            }
+        })
+        .catch(error => console.error("Error loading books:", error));
+}
             // Listen for user typing in the search bar
             if (searchInput) {
                 searchInput.addEventListener('input', (e) => {

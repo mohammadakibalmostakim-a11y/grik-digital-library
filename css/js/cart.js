@@ -23,20 +23,23 @@ if (paidBookContainer) {
             displayPaidBooks(data);
 
             // Search logic (same as free books, applied to paid data)
-            if (paidSearchBar) {
-                paidSearchBar.addEventListener('input', (e) => {
-                    const searchTerm = e.target.value.toLowerCase();
-                    const filteredBooks = data.filter(book => 
-                        book.title.toLowerCase().includes(searchTerm) || 
-                        book.author.toLowerCase().includes(searchTerm)
-                    );
-                    displayPaidBooks(filteredBooks);
+         const paidSearchBtn = document.getElementById("paid-search-btn");
+
+            function performPaidSearch() {
+                const searchTerm = paidSearchBar.value.toLowerCase();
+                const filteredBooks = data.filter(book => 
+                    book.title.toLowerCase().includes(searchTerm) || 
+                    book.author.toLowerCase().includes(searchTerm)
+                );
+                displayPaidBooks(filteredBooks);
+            }
+
+            if (paidSearchBtn && paidSearchBar) {
+                paidSearchBtn.addEventListener('click', performPaidSearch);
+                paidSearchBar.addEventListener('keypress', (e) => {
+                    if (e.key === 'Enter') performPaidSearch();
                 });
             }
-        })
-        .catch(error => console.error("Error loading premium books:", error));
-}
-
 function displayPaidBooks(books) {
     paidBookContainer.innerHTML = ""; // Clear container
 
